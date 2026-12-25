@@ -1,7 +1,7 @@
 {
-  "version": "1.0.128",
-  "sha256Linux_x64": "sha256-65fSKS1IY1PXWjoALWYdBWp3UH2oIPmPz2IGxiWmSz4=",
-  "sha256Linux_arm64": "sha256-/sLcHh3rK0WLtXM2MjQPxkAizZ71gPanOm2693fkiOQ=",
-  "sha256Darwin_x64": "sha256-V37pPVi82bzG8ymiqJHWGLOx8Mn5rnqKgIuajth3cec=",
-  "sha256Darwin_arm64": "sha256-Xj1J2O+1ATxo4ULSN980Zw2BXqcHbSTois0JZ5u2dmE="
+  "version": "1.0.129",
+  "sha256Linux_x64": "sha256-W6DrzdbGDjUTfxc5ax3X6vnRwAzYbgubmClcLh3fkDo=",
+  "sha256Linux_arm64": "sha256-G8gaGS5fcIi4ePlc130myTfK1EnQNPlw2O6KG6NutKQ=",
+  "sha256Darwin_x64": "sha256-I05RJzn7o2w8E8WaZ0J+D0Hzi8h5oS72o2mlntC3R0g=",
+  "sha256Darwin_arm64": "sha256-RvrfOPYXkyMZ5DEhligobO9Y1mvpEs5F57x+C+y8exY="
 }
